@@ -1,5 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://longtmb2003.github.io/sitemap.xml
-
